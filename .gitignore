@@ -1,0 +1,30 @@
+# Databases
+imdb.db
+imdb.db-wal
+imdb.db-shm
+my_shows.db
+letterboxd.db
+mal.db
+mdl.db
+omdb.db
+
+# Data files
+data/
+posters/
+movie_posters/
+poster_mapping.json
+movie_poster_mapping.json
+*.log
+
+# Personal exports
+trakt-export-*/
+trakt-export-*.zip
+prompts.txt
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
